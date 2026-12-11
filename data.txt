@@ -1,0 +1,18 @@
+DATA LOG
+******************************
+Customer Name: sufyaan
+GARDEN SERVICE: Leaf Clearance
+VAT: R 150.0
+DISCOUNT: R 50.0
+TOTAL: R 1100.0
+******************************
+
+DATA LOG
+******************************
+Customer Name: sufyaan
+GARDEN SERVICE: Hedge Cutting
+VAT: R 82.5
+DISCOUNT: R 27.5
+TOTAL: R 605.0
+******************************
+
